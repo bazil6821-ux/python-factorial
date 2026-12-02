@@ -20,19 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-# Initialize the factorial result to 1
-factorial = 1
+import math
 
-# Initialize the input number to 6
-number = 6
-
-def calculate_factorial(number):
-    factorial = 1
-    for i in range(1, number + 1):
-        factorial *= i
-    return factorial
-
-print(calculate_factorial(5))
-print(calculate_factorial(7))
-print(calculate_factorial(9))
-print(calculate_factorial(10))
+number = 5
+result = math.factorial(number)
+print(f"The factorial of {number} is {result}")
