@@ -26,8 +26,13 @@ factorial = 1
 # Initialize the input number to 6
 number = 6
 
-# Loop from 1 to number (inclusive) and multiply factorial by each number
-for i in range(1, number + 1):
-    factorial *= i
+def calculate_factorial(number):
+    factorial = 1
+    for i in range(1, number + 1):
+        factorial *= i
+    return factorial
 
-print(f"The factorial of {number} is {factorial}")
+print(calculate_factorial(5))
+print(calculate_factorial(7))
+print(calculate_factorial(9))
+print(calculate_factorial(10))
